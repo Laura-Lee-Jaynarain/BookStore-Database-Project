@@ -236,9 +236,15 @@ Never commit production credentials or active database connection files to a pub
 
 ---
 
-## Author
-
-Laura-Lee Jaynarain
+## Built by a collaborative student development team.
+```
+Laura-lee Jaynarain
+Declin Vorkel
+Tebatso letsoalo
+Denzel Takunda Muranganwa
+```
+##Status
+Currently deployed internally as a demo. Active development ongoing.
 
 DBA381 – Database Administration Project
 
