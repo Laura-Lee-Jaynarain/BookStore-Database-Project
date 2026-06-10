@@ -246,6 +246,12 @@ Denzel Takunda Muranganwa
 ##Status
 Currently deployed internally as a demo. Active development ongoing.
 
+## Security Notice
+
+Oracle Wallet files and database credentials have been intentionally excluded from this repository.
+
+Users wishing to run the project should generate their own Oracle Autonomous Database wallet and update connection settings accordingly.
+
 DBA381 – Database Administration Project
 
 Oracle Database 21c | Oracle Autonomous Database
