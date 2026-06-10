@@ -1,4 +1,4 @@
-# 📚 DBA381 – BookStore Database Project
+# DBA381 – BookStore Database Project
 
 ## Overview
 
